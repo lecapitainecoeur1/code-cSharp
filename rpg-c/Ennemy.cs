@@ -73,6 +73,5 @@ public class Ennemy
     }
     public void PrendreDegats(int degats)
     {
-        vie -= degats;
-    }
+        vie -= degats
 }

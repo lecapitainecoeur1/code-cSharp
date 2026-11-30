@@ -65,7 +65,7 @@ while(wentContinue){
     {
         if (restart == "1")
         {
-            joueur1.resetJoueur();
+            joueur1.ResetJoueur();
         }
         else
         {

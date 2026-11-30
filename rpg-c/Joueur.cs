@@ -17,7 +17,8 @@ public class Joueur
     public int monaie;
     public int endurance;
     public int enduranceRequiseAttaque2;
-    int ajoutDegats;
+    public int ajoutDegats;
+    public int bonnusAttaque;
 
     public Joueur(int nbVie, int nbForce, int nbExp, int nbLvlCapExp, int nbLvl, int nbPotion, int nbMonaie, int nbEndurance)
     {
@@ -31,6 +32,7 @@ public class Joueur
         potions = nbPotion;
         monaie = nbMonaie;
         endurance = nbEndurance;
+        bonnusAttaque = 1;
         reductionDegats = 100;
         attaqueEnnemiBonnus = 100;
         enduranceRequiseAttaque2 = 10;
@@ -86,7 +88,7 @@ public class Joueur
         reductionDegats = 100;
         attaqueEnnemiBonnus = 100;
     }
-    public void resetJoueur()
+    public void ResetJoueur()
     {
         vie = 20;
         maxVie = 20;
